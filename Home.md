@@ -2,6 +2,8 @@ Welcome to the Taipei Hackerspace wiki!
 
 This is a list of links to Taipei Hackerspace administrative documents:
 
+TODO SECURITY!!!
+
 Association member and officer list
 https://docs.google.com/spreadsheets/d/1XlN_KiTLJIGthoZKK7OIMSvBD6W16KQvckMp7ILN1UM
 
