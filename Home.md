@@ -24,6 +24,7 @@ General mailing list on Google Groups
 https://groups.google.com/forum/?fromgroups#!forum/taipeihackerspace
 
 Keyholders mailing list on Google Groups
+(includes keyholders 
 https://groups.google.com/forum/?fromgroups#!forum/tpehack-keyholders
 
 Facebook page
@@ -43,4 +44,17 @@ https://github.com/taipeihackerspace
 
 Domain name hosting...
 Gandi?
+
+Should this stuff be member-only access?
+
+Bank account
+?
+
+Landlady
+
+Telephone / Internet company
+
+Electricity
+
+Water company
 
