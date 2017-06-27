@@ -20,4 +20,27 @@ https://docs.google.com/document/d/1hdHqjdwiPoz123rzYUCxZWWQs8uRahNLNw3jM8-zKdQ
 Web site source code on Github
 https://github.com/taipeihackerspace/webtemp/
 
+General mailing list on Google Groups
+https://groups.google.com/forum/?fromgroups#!forum/taipeihackerspace
+
+Keyholders mailing list on Google Groups
+https://groups.google.com/forum/?fromgroups#!forum/tpehack-keyholders
+
+Facebook page
+https://www.facebook.com/TaipeiHackerspace
+
+Facebook group
+https://www.facebook.com/groups/tpehack/
+
+Google+ page (not used much anymore)
+https://plus.google.com/100085911445404984901
+
+Twitter account (not used much yet)
+https://twitter.com/taipeihack
+
+GitHub account
+https://github.com/taipeihackerspace
+
+Domain name hosting...
+Gandi?
 
