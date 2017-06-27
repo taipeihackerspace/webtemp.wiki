@@ -2,8 +2,6 @@ Welcome to the Taipei Hackerspace wiki!
 
 This is a list of links to Taipei Hackerspace administrative documents:
 
-TODO SECURITY!!!
-
 Association member and officer list
 https://docs.google.com/spreadsheets/d/1XlN_KiTLJIGthoZKK7OIMSvBD6W16KQvckMp7ILN1UM
 
@@ -44,19 +42,6 @@ https://twitter.com/taipeihack
 GitHub account
 https://github.com/taipeihackerspace
 
-Domain name hosting...
-Gandi?
-
-Should this stuff be member-only access?
-
-Bank account
-?
-
-Landlady
-
-Telephone / Internet company
-
-Electricity
-
-Water company
+More administrative links including domain name hosting, bank account, landlady contact, telephone / internet, electricity, water companies
+https://docs.google.com/document/d/1rQX488ivdJ4vzSexGAeOn5e04DABAPlTLm9lxA6Db6E/edit?usp=sharing
 
